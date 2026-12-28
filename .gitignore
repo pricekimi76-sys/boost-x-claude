@@ -1,0 +1,8 @@
+out/
+node_modules/
+*.tar.gz
+wallet.json
+.env
+.env.*
+credentials
+.makefun-local/
